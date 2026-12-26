@@ -1,11 +1,11 @@
 <!-- ============ HEADER BANNER ============ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Ashish%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20MERN%20Developer&descAlignY=55&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Ashish%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Spring%20Boot%20Microservices%20%7C%20MERN&descAlignY=55&descSize=20" />
 
 <div align="center">
 
 ### Hi there 👋, I'm Ashish
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;Spring+Boot+Microservices+%7C+PostgreSQL;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+Kubernetes+%7C+Jenkins+%7C+AWS;500%2B+DSA+Problems+Solved" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Spring+Boot+Microservices;MERN+Stack+Developer;PostgreSQL+%7C+Docker+%7C+AWS;656+DSA+Problems+Solved" alt="Typing SVG" />
 
 <br/>
 
@@ -21,11 +21,11 @@
 
 I'm a **Full Stack Developer** who enjoys building production-ready web applications — from REST APIs and authentication to Docker deployments on a VPS.
 
-- 🎓 &nbsp; B.Tech CSE at **Lovely Professional University** (CGPA 7.35)
+- 🎓 &nbsp; B.Tech CSE at **Lovely Professional University** (CGPA 7.37)
 - 💼 &nbsp; Full Stack Web Development Intern at **SparkIIT** (Sep – Dec 2025)
 - 🚀 &nbsp; Currently building **TradeEngine**, a production MERN e-commerce platform
-- 🔥 &nbsp; Solved **500+ DSA problems** — **270** on LeetCode, **233** on GeeksforGeeks
-- 🏆 &nbsp; LeetCode contest rating **1412** · **100 Days Badge** (2025, 2026)
+- 🔥 &nbsp; Solved **656 DSA problems** — **415** on LeetCode, **241** on GeeksforGeeks
+- 🏆 &nbsp; LeetCode contest rating **1389** · **100 Days Badge** (2025, 2026)
 - ☁️ &nbsp; Deploying with **Docker, Nginx, VPS and Cloudflare**
 - 📫 &nbsp; Reach me at **ashishs8927@gmail.com**
 
@@ -151,9 +151,9 @@ Full-stack MERN platform for structured DSA learning with real-time progress tra
 <!-- ============ ACHIEVEMENTS ============ -->
 ## 🏆 Achievements
 
-- Solved **503 DSA problems** — **270** on [LeetCode](https://leetcode.com/u/ashish_2208/) and **233** on [GeeksforGeeks](https://www.geeksforgeeks.org/user/ashish9753/)
+- Solved **656 DSA problems** — **415** on [LeetCode](https://leetcode.com/u/ashish_2208/) and **241** on [GeeksforGeeks](https://www.geeksforgeeks.org/user/ashish9753/)
 - Earned the **100 Days Badge** (2025 and 2026)
-- LeetCode **contest rating 1412**
+- LeetCode **contest rating 1389**
 
 ---
 
