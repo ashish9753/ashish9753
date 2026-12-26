@@ -5,7 +5,7 @@
 
 ### Hi there 👋, I'm Ashish
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+Kubernetes+%7C+Jenkins+%7C+AWS;500%2B+DSA+Problems+Solved" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;Spring+Boot+Microservices+%7C+PostgreSQL;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+Kubernetes+%7C+Jenkins+%7C+AWS;500%2B+DSA+Problems+Solved" alt="Typing SVG" />
 
 <br/>
 
@@ -36,7 +36,7 @@ I'm a **Full Stack Developer** who enjoys building production-ready web applicat
 
 **Languages**
 
-<p><img src="https://skillicons.dev/icons?i=java,js,mysql,html,css" /></p>
+<p><img src="https://skillicons.dev/icons?i=java,js,mysql,postgresql,html,css" /></p>
 
 **Frontend**
 
